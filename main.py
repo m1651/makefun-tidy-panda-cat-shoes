@@ -6,8 +6,8 @@ The entry is a single UTF-8 line written to /output/entry.txt.
 from pathlib import Path
 
 EXCUSE = (
-    "Sorry I'm late, boss — my cat parked on both warm shoes like a tiny bouncer, "
-    "rejected every bribe unblinking, and the meeting started without my feet."
+    "Sorry I'm late — my cat claimed both shoes like a tiny bouncer, stared down "
+    "three tuna bribes as I stood in socks, and the meeting started without my feet."
 )
 
 
